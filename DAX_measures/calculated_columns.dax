@@ -1,0 +1,18 @@
+// ==========================================
+// CALCULATED COLUMNS
+// ==========================================
+
+// Calendar Table
+short_day = UPPER(LEFT('Calendar'[Day Name], 3))
+short_month = UPPER(LEFT('Calendar'[Month Name], 3))
+Today = TODAY()
+weekday = WEEKDAY('Calendar'[Date], 2)
+Weekend = IF('Calendar'[weekday] = 6 || 'Calendar'[weekday] = 7, "heftesonu", "hefteici")
+
+// Customers Table
+parent = IF(Customers[TotalChildren] > 0, "yes", "no")
+mix = Customers[Status] & " - " & Customers[parent]
+Customer Priority = IF(AND(Customers[Age] < 50, Customers[AnnualIncome] > 100000), "Priority", "Standard")
+
+// Sales Table
+Product_price = RELATED(Products[ProductPrice])
