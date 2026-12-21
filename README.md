@@ -6,13 +6,13 @@ An interactive 3-page Power BI report analyzing retail sales performance, target
 ## Dashboard Preview
 
 ### 1. Executive Overview
-![Overview Page](overview.png)
+![Overview Page](exports/overview.png)
 
 ### 2. Product Drill-Through Analysis
-![Products Page](products.png)
+![Products Page](exports/products.png)
 
 ### 3. Customer Segmentation & Trends
-![Customers Page](customers.png)
+![Customers Page](exports/customers.png)
 
 ## Key Pages & Analytical Scope
 - **Overview:** Tracks overall performance against targets — **$1.83M** revenue (vs. $1.95M goal, -6.08%), **2,146** orders (vs. 2.38K goal, -9.89%), and **167** returns (vs. 185.90 target, +10.17%) — alongside category treemaps, subcategory volume bars, product-level share of orders (`84,174` total units), and date/continent slicers.
